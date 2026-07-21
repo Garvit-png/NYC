@@ -1,0 +1,57 @@
+/* px , % , rem , em , vw, vh ,  */
+
+
+/* ppi , pixel per inch  */
+
+
+/* vw - screen ki width pe depend krda hai  */
+
+/* vh - view port height - height ke hisab se screen ki  */
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+h1{
+    color: black ;
+    background: purple;
+    font-size: 60px;
+    letter-spacing: 10px;
+    font-family:'Courier New', Courier, monospace;
+    text-transform: capitalize;
+
+}
+
+/* display block bol raha , ki us row mein aur koi ni aaskta mere elava, sara vacant space mera hai  */
+
+/* display flex bolta hai , ki jitne bhi child elements hai , voh sare ek hi line mein aayenge cahhce size km krna pade */
+
+
+
+
+
+/* #firsth1tag{
+    color: black;
+    background-color: purple;
+}
+
+.secondh1tag{
+    background-color: aqua;
+    color: black;
+} */
+
+
+div{
+    background-color: black;
+    padding-top: 10px;
+
+}
+
+
+/* align items - vertically cheezo ko center krdeta hai with centre property */
+/* justify se horizontally centre ho jayega */
+
+
+/* justify content space between - bs jaga chahiye beech mein jitni ho ske  */
+
